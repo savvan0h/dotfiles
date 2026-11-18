@@ -24,9 +24,9 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/nanaism/yomiyasu.git",
       "skillPath": "skills/yomiyasu/SKILL.md",
-      "skillFolderHash": "c38e31ece9ee7b17e4553708f324f07489bcfe28",
+      "skillFolderHash": "185b4956edc817e6eacd89152785ec4a62507ec5",
       "installedAt": "2026-10-14T04:17:03.543Z",
-      "updatedAt": "2026-10-26T05:23:43.521Z"
+      "updatedAt": "2026-11-18T07:12:48.993Z"
     },
     "stop-slop": {
       "source": "hardikpandya/stop-slop",
