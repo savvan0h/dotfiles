@@ -123,6 +123,11 @@
       "allowWrite": [
         "~/.cache/uv"
       ],
+      "denyRead": [
+        ".env",
+        ".env.*",
+        "~/.aws/**"
+      ]
     },
     "excludedCommands": [
       "ps *",
