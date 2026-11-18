@@ -1,6 +1,4 @@
 {
-  "model": "opus",
-  "autoUpdatesChannel": "latest",
   "env": {
     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
   },
@@ -33,9 +31,12 @@
       "Bash(sudo *)",
       "Bash(kubectl *)"
     ],
-    "ask": ["Bash(wget *)"],
+    "ask": [
+      "Bash(wget *)"
+    ],
     "defaultMode": "auto"
   },
+  "model": "opus",
   "hooks": {
     "PostToolUse": [
       {
@@ -71,6 +72,10 @@
       }
     ]
   },
+  "statusLine": {
+    "type": "command",
+    "command": "~/.claude/statusline.sh"
+  },
   "enabledPlugins": {
     "frontend-design@claude-plugins-official": true,
     "context7@claude-plugins-official": true,
@@ -103,14 +108,24 @@
     "autoAllowBashIfSandboxed": true,
     "allowUnsandboxedCommands": false,
     "network": {
+      "allowedDomains": [
+        "github.com",
+        "api.github.com"
+      ],
       "allowLocalBinding": true,
-      "allowedDomains": ["github.com", "api.github.com"],
-      "allowMachLookup": ["com.apple.trustd.agent"]
+      "allowMachLookup": [
+        "com.apple.trustd.agent"
+      ]
     },
     "filesystem": {
-      "allowWrite": ["~/.cache/uv"]
+      "allowWrite": [
+        "~/.cache/uv"
+      ],
     },
-    "excludedCommands": ["ps *", "docker *"]
+    "excludedCommands": [
+      "ps *",
+      "docker *"
+    ]
   },
   "pluginConfigs": {
     "ponytail@ponytail": {
@@ -120,9 +135,6 @@
       }
     }
   },
+  "autoUpdatesChannel": "latest",
   "theme": "dark",
-  "statusLine": {
-    "type": "command",
-    "command": "~/.claude/statusline.sh"
-  }
 }
