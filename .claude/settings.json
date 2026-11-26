@@ -140,7 +140,8 @@
     },
     "filesystem": {
       "allowWrite": [
-        "~/.cache/uv"
+        "~/.cache/uv",
+        "~/.docker/buildx"
       ],
       "denyRead": [
         ".env",
