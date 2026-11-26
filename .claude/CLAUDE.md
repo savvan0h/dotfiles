@@ -65,6 +65,7 @@ Strong success criteria let you loop independently. Weak criteria ("make it work
 **Always use the `yomiyasu` skill when writing Japanese documents.**
 
 - After drafting any Japanese document (README, spec, PR description, report, article, etc.), invoke `yomiyasu` to polish it before finalizing.
+- When invoking `yomiyasu`, ask it to return only the polished text (「本文だけを返して」) so it skips the completion report. The checks still run.
 
 ## 6. English Writing
 
