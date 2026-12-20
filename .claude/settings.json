@@ -108,7 +108,8 @@
     "pyright-lsp@claude-plugins-official": true,
     "codex@openai-codex": true,
     "claude-code-setup@claude-plugins-official": true,
-    "ponytail@ponytail": true
+    "ponytail@ponytail": true,
+    "drawio@drawio": true
   },
   "extraKnownMarketplaces": {
     "openai-codex": {
@@ -121,6 +122,12 @@
       "source": {
         "source": "github",
         "repo": "DietrichGebert/ponytail"
+      }
+    },
+    "drawio": {
+      "source": {
+        "source": "github",
+        "repo": "jgraph/drawio-mcp"
       }
     }
   },
